@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Styled HTML Form</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-100 min-h-screen flex items-center justify-center">
+    <form
+      action=""
+      class="bg-white shadow-lg rounded-lg p-8 w-full max-w-md space-y-6"
+    >
+      <h1 class="text-2xl font-bold text-center text-blue-600">Registration Form</h1>
+
+      <!-- Full Name -->
+      <div>
+        <label for="fname" class="block text-gray-700 font-medium">Full Name</label>
+        <input
+          type="text"
+          id="fname"
+          name="fname"
+          placeholder="Enter your full name"
+          class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"
+        />
+      </div>
+
+      <!-- Phone Number -->
+      <div>
+        <label for="phone-number" class="block text-gray-700 font-medium">Phone Number</label>
+        <input
+          type="tel"
+          id="phone-number"
+          name="phone-number"
+          placeholder="Enter phone number"
+          class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"
+        />
+      </div>
+
+      <!-- Email -->
+      <div>
+        <label for="email" class="block text-gray-700 font-medium">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter email address"
+          class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"
+        />
+      </div>
+
+      <!-- DOB -->
+      <div>
+        <label for="DOB" class="block text-gray-700 font-medium">Date of Birth</label>
+        <input
+          type="date"
+          id="DOB"
+          name="DOB"
+          class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"
+        />
+      </div>
+
+      <!-- Certificate -->
+      <div>
+        <label for="certificate" class="block text-gray-700 font-medium">Upload Certificate</label>
+        <input
+          type="file"
+          id="certificate"
+          name="certificate"
+          class="mt-1 w-full text-gray-600"
+        />
+      </div>
+
+      <!-- Gender -->
+      <div>
+        <span class="block text-gray-700 font-medium">Gender</span>
+        <div class="mt-2 flex items-center space-x-6">
+          <label class="flex items-center space-x-2">
+            <input type="radio" name="gender" value="male" class="text-blue-500 focus:ring-blue-400" />
+            <span>Male</span>
+          </label>
+          <label class="flex items-center space-x-2">
+            <input type="radio" name="gender" value="female" class="text-blue-500 focus:ring-blue-400" />
+            <span>Female</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Active -->
+      <div class="flex items-center space-x-2">
+        <input
+          type="checkbox"
+          id="active"
+          name="active"
+          class="text-blue-500 focus:ring-blue-400"
+        />
+        <label for="active" class="text-gray-700">Active</label>
+      </div>
+
+      <!-- Submit Button -->
+      <button
+        type="submit"
+        class="w-full bg-blue-500 text-white font-semibold py-3 rounded-lg hover:bg-blue-600 transition duration-200"
+      >
+        Submit
+      </button>
+    </form>
+  </body>
+</html>
